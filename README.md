@@ -7,8 +7,7 @@
 > book of merchants under a fintech platform, and track the revenue they earn from doing so.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information are included. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information are included.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -88,8 +87,6 @@ test coverage across merchant scoping, service management, and revenue reporting
   to another reseller's merchants
 - Validated revenue calculation accuracy against the underlying commercial/settlement data
 - Logged, triaged, and tracked defects through their full lifecycle
-
-**Timeline:** `[Add Duration]`
 
 ---
 
